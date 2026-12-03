@@ -1240,6 +1240,8 @@ val ytelseToHjemler =
                 HjemmelAndUtfasesStatus(FTRL_22_15),
                 HjemmelAndUtfasesStatus(FTRL_22_17),
                 HjemmelAndUtfasesStatus(FS_AAP_12),
+                HjemmelAndUtfasesStatus(FVL_2),
+                HjemmelAndUtfasesStatus(FVL_28),
                 HjemmelAndUtfasesStatus(FVL_31),
                 HjemmelAndUtfasesStatus(FVL_35),
                 HjemmelAndUtfasesStatus(TRRL_9),

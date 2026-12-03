@@ -12,6 +12,7 @@ enum class Hjemmel(
     val spesifikasjon: String,
 ) {
     // @formatter:off
+    FVL_2("FVL_2", LovKilde.FORVALTNINGSLOVEN, "§ 2"),
     FVL_11("FVL_11", LovKilde.FORVALTNINGSLOVEN, "§ 11"),
     FVL_12("FVL_12", LovKilde.FORVALTNINGSLOVEN, "§ 12"),
     FVL_14("FVL_14", LovKilde.FORVALTNINGSLOVEN, "§ 14"),
