@@ -1169,6 +1169,7 @@ val ytelseToHjemler =
                 HjemmelAndUtfasesStatus(FTRL_22_17A),
                 HjemmelAndUtfasesStatus(FS_TILL_ST_1_3_MOBILITET),
                 HjemmelAndUtfasesStatus(FS_TILL_ST_3_REISE),
+                HjemmelAndUtfasesStatus(FS_TILL_ST_5),
                 HjemmelAndUtfasesStatus(FS_TILL_ST_6_FLYTTING),
                 HjemmelAndUtfasesStatus(FS_TILL_ST_7_BEREGNING_FLYTTING),
                 HjemmelAndUtfasesStatus(FS_TILL_ST_8_BOLIG),
