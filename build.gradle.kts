@@ -6,14 +6,14 @@ val ktlintVersion = "1.8.0"
 val jakartaPersistenceApiVersion = "3.2.0"
 val junitJupiterVersion = "6.1.3"
 val assertjCoreVersion = "3.27.7"
-val jackson = "2.22"
+val jackson = "2.23"
 
 plugins {
-    kotlin("jvm") version "2.4.20"
+    kotlin("jvm") version "2.5.0"
     id("maven-publish")
     id("java-library")
-    id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
-    id("dev.detekt") version "2.0.0-alpha.6"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.0"
+    id("dev.detekt") version "2.0.0-alpha.7"
 }
 
 group = "no.nav.klage"
